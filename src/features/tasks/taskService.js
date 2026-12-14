@@ -1,6 +1,7 @@
 import axios from 'axios'
 
-const API_URL = 'https://taskmernbackend-nabendubiswas.b4a.run/api/tasks/'
+const API_URL_PROD = 'https://taskmernbackend-nabendubiswas.b4a.run/api/tasks/'
+const API_URL= 'http://localhost:8000/api/tasks/'
 
 const createTask = async (taskData, token) => {
     const config = {
