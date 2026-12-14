@@ -1,4 +1,4 @@
-# SaaS Task Management Dashboard
+# FRONTEND FOR SaaS Task Management Dashboard
 
 A full-stack SaaS task management application designed to help users organize tasks, manage workflows, and track productivity through an intuitive dashboard.
 
