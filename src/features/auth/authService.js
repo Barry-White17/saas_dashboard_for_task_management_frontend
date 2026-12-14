@@ -1,5 +1,4 @@
 import axios from 'axios'
-const API_URL_PROD = 'https://taskmernbackend-nabendubiswas.b4a.run/api/users/'
 const API_URL= 'http://localhost:8000/api/users/'
 
 const register = async (userData) => {
