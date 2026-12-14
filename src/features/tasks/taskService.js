@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL= 'http://localhost:8000/api/tasks/'
+const API_URL= 'saas-dashboard-for-task-management-backend.vercel.app/api/tasks/'
 
 const createTask = async (taskData, token) => {
     const config = {
